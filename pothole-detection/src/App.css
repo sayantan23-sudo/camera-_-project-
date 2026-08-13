@@ -1,0 +1,773 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background: #07111f;
+
+  color: white;
+}
+
+/* =========================
+   APP
+========================= */
+
+.app {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      #12345a 0%,
+      transparent 35%
+    ),
+    #07111f;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  height: 75px;
+
+  padding: 0 7%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  border-bottom:
+    1px solid #203148;
+
+  background:
+    rgba(7, 17, 31, 0.95);
+
+  position: relative;
+
+  z-index: 10;
+}
+
+.logo {
+  font-size: 24px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #20d6a3;
+}
+
+nav {
+  display: flex;
+
+  gap: 35px;
+}
+
+nav a {
+  color: #aebbd0;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  transition:
+    color 0.2s ease;
+}
+
+nav a:hover {
+  color: #20d6a3;
+}
+
+.status {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+.status-dot {
+  color: #55e6a5;
+
+  font-size: 12px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  width: 86%;
+
+  margin: auto;
+
+  min-height: 550px;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  gap: 60px;
+
+  align-items: center;
+}
+
+.hero-content {
+  min-width: 0;
+}
+
+.subtitle {
+  color: #ffffff;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  letter-spacing: 1.5px;
+
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+
+  line-height: 1.05;
+
+  margin-bottom: 25px;
+
+  color: #ffffff;
+}
+
+.hero h1 span {
+  color: #20d6a3;
+}
+
+.description {
+  max-width: 530px;
+
+  color: #9eabc0;
+
+  font-size: 18px;
+
+  line-height: 1.7;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 35px;
+}
+
+.primary-btn,
+.secondary-btn,
+.stop-btn,
+.switch-btn {
+  min-height: 48px;
+
+  padding:
+    14px 22px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover,
+.stop-btn:hover,
+.switch-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* START */
+
+.primary-btn {
+  border: none;
+
+  background: #20d6a3;
+
+  color: #06151a;
+
+  font-weight: bold;
+}
+
+.primary-btn:hover {
+  background: #2ce5b1;
+}
+
+/* VIEW */
+
+.secondary-btn {
+  border:
+    1px solid #34465d;
+
+  background: transparent;
+
+  color: white;
+}
+
+.secondary-btn:hover {
+  background: #102033;
+
+  border-color: #4c6685;
+}
+
+/* STOP */
+
+.stop-btn {
+  border: none;
+
+  background: #ff4d4d;
+
+  color: white;
+
+  font-weight: bold;
+}
+
+.stop-btn:hover {
+  background: #ff6464;
+}
+
+/* SWITCH */
+
+.switch-btn {
+  border:
+    1px solid #20d6a3;
+
+  background: #102a2b;
+
+  color: #20d6a3;
+
+  font-weight: bold;
+}
+
+.switch-btn:hover {
+  background: #143b3a;
+}
+
+/* =========================
+   CAMERA INFO
+========================= */
+
+.camera-mode-info {
+  margin-top: 18px;
+
+  color: #8f9db0;
+
+  font-size: 14px;
+}
+
+.camera-mode-info strong {
+  color: #20d6a3;
+}
+
+/* =========================
+   CAMERA CARD
+========================= */
+
+.camera-card {
+  min-width: 0;
+
+  background: #0d1b2d;
+
+  border:
+    1px solid #263b55;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  box-shadow:
+    0 20px 60px
+    rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   CAMERA HEADER
+========================= */
+
+.camera-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 15px;
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+  color: #aebbd0;
+}
+
+.live {
+  color: #20d6a3;
+}
+
+.offline {
+  color: #8495aa;
+}
+
+/* =========================
+   CAMERA BOX
+========================= */
+
+.camera-box {
+  position: relative;
+
+  width: 100%;
+
+  height: 330px;
+
+  overflow: hidden;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.25),
+      rgba(0, 0, 0, 0.25)
+    ),
+    repeating-linear-gradient(
+      0deg,
+      #1b2a35 0px,
+      #1b2a35 2px,
+      #17232d 2px,
+      #17232d 4px
+    );
+}
+
+/* =========================
+   VIDEO
+========================= */
+
+.camera-video {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+
+  background: #000;
+
+  z-index: 1;
+}
+
+/*
+   Mirror the FRONT camera.
+
+   This makes the front camera behave
+   like a normal selfie camera.
+
+   The rear camera stays normal.
+*/
+
+.camera-video.front-camera {
+  transform: scaleX(-1);
+}
+
+/* =========================
+   PLACEHOLDER
+========================= */
+
+.camera-placeholder {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 2;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 30px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.25),
+      rgba(0, 0, 0, 0.25)
+    ),
+    repeating-linear-gradient(
+      0deg,
+      #1b2a35 0px,
+      #1b2a35 2px,
+      #17232d 2px,
+      #17232d 4px
+    );
+}
+
+.camera-icon {
+  font-size: 55px;
+
+  margin-bottom: 15px;
+}
+
+.camera-placeholder h3 {
+  color: #c1ccda;
+
+  font-size: 20px;
+
+  margin-bottom: 8px;
+}
+
+.camera-placeholder p {
+  color: #c1ccda;
+
+  font-size: 16px;
+
+  line-height: 1.5;
+}
+
+.camera-placeholder small {
+  color: #8495aa;
+
+  margin-top: 8px;
+}
+
+/* =========================
+   LIVE BADGE
+========================= */
+
+.camera-live-badge {
+  position: absolute;
+
+  top: 12px;
+
+  right: 12px;
+
+  z-index: 5;
+
+  padding:
+    7px 11px;
+
+  border-radius: 6px;
+
+  background:
+    rgba(0, 0, 0, 0.65);
+
+  color: white;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  letter-spacing: 0.5px;
+}
+
+.camera-live-badge span {
+  color: #20d6a3;
+
+  margin-right: 4px;
+}
+
+/* =========================
+   CAMERA MODE BADGE
+========================= */
+
+.camera-mode-badge {
+  position: absolute;
+
+  left: 12px;
+
+  top: 12px;
+
+  z-index: 5;
+
+  padding:
+    7px 11px;
+
+  border-radius: 6px;
+
+  background:
+    rgba(0, 0, 0, 0.65);
+
+  color: white;
+
+  font-size: 11px;
+
+  font-weight: bold;
+}
+
+/* =========================
+   CAMERA ERROR
+========================= */
+
+.camera-error {
+  margin-top: 12px;
+
+  padding:
+    12px 15px;
+
+  border-radius: 8px;
+
+  border:
+    1px solid
+    rgba(255, 77, 77, 0.2);
+
+  background:
+    rgba(255, 77, 77, 0.08);
+
+  color: #ff7777;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+/* =========================
+   STATISTICS
+========================= */
+
+.stats {
+  width: 86%;
+
+  margin:
+    20px auto 80px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 18px;
+}
+
+.stat-card {
+  background: #0d1b2d;
+
+  border:
+    1px solid #263b55;
+
+  border-radius: 14px;
+
+  padding: 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+}
+
+.stat-icon {
+  font-size: 30px;
+}
+
+.stat-card h3 {
+  font-size: 25px;
+
+  margin-bottom: 5px;
+}
+
+.stat-card p {
+  color: #8f9db0;
+
+  font-size: 13px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  text-align: center;
+
+  padding: 25px;
+
+  border-top:
+    1px solid #203148;
+
+  color: #68788d;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+
+    padding:
+      50px 0;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .camera-box {
+    height: 400px;
+  }
+
+  .stats {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  nav {
+    display: none;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .navbar {
+    height: 65px;
+
+    padding:
+      0 5%;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .status {
+    font-size: 12px;
+  }
+
+  .hero {
+    width: 90%;
+
+    padding:
+      35px 0;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .buttons {
+    width: 100%;
+
+    flex-direction: column;
+  }
+
+  .primary-btn,
+  .secondary-btn,
+  .stop-btn,
+  .switch-btn {
+    width: 100%;
+  }
+
+  .camera-card {
+    padding: 12px;
+
+    border-radius: 14px;
+  }
+
+  .camera-box {
+    height: 300px;
+  }
+
+  .camera-placeholder {
+    padding: 20px;
+  }
+
+  .camera-placeholder p {
+    font-size: 14px;
+  }
+
+  .stats {
+    width: 90%;
+
+    grid-template-columns: 1fr;
+
+    margin-bottom: 50px;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+}
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width: 400px) {
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .camera-box {
+    height: 260px;
+  }
+
+  .camera-live-badge,
+  .camera-mode-badge {
+    font-size: 10px;
+
+    padding:
+      6px 8px;
+  }
+}
